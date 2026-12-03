@@ -17991,5 +17991,93 @@
         "description": "ACES 2.0 OCIO output views will now show content correctly instead of grey."
       }
     ]
+  },
+  "14465fe9401e459617e64a7bdc5df8ea96b54772ff77f8453b5bc7c6f3a3133e": {
+    "version": "r34.3.1",
+    "url": "https://help.disguise.one/designer/release-notes/r34#r3431---hotfixes",
+    "build": "279859",
+    "starter_build": "279860",
+    "released": "December 2nd 2026",
+    "entries": [
+      {
+        "category": "Improvements",
+        "dsof": "DSOF-34537",
+        "description": "On servers with AMD GPUs, Designer now raises the DisplayPort pre-emphasis on the outputs feeding Quad SDI and Quad DVI VFC cards by default, which prevents intermittent underruns on those cards."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34693",
+        "description": "Designer will no longer hang, or throw access violations, when Looks use a global crossfade."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34640",
+        "description": "Designer will no longer freeze when adding a layer to a project with many text layers."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34613",
+        "description": "Designer will no longer hang with an unresponsive GUI after a video input texture is moved to the trash."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34717",
+        "description": "Designer will no longer raise a “not part of the track” error when a RenderStream layer’s editor is open while another transport manager’s track is current."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34122",
+        "description": "Designer will now keep the outgoing clip playing for the whole video layer crossfade when the clip changes during playback, instead of freezing it."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-26069",
+        "description": "Designer will no longer leak memory while the **RenderStream** Receive Health widget is open. This could occasionally lead to crashes in long-running sessions testing and editing RenderStream Layers."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-33525",
+        "description": "Designer will now run local plugins that set `requiresSession: false` without an active Ethernet link."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34652",
+        "description": "Designer will now accept a **Sockpuppet** property’s option values sent over OSC or HTTP regardless of their case, so “pause” now sets a layer’s **At End Point** to **Pause**."
+      }
+    ]
+  },
+  "1aaeab298c3e272c6c360b0ee6c13b8ed4129cabf2fc2cf52b40d58e002490e7": {
+    "version": "r32.5.1",
+    "url": "https://help.disguise.one/designer/release-notes/r32#r3251---hotfixes",
+    "build": "279853",
+    "entries": [
+      {
+        "category": "Improvements",
+        "description": "On servers with AMD GPUs, Designer now raises the DisplayPort pre-emphasis on the outputs feeding Quad SDI and Quad DVI VFC cards by default, which prevents intermittent underruns on those cards.",
+        "dsof": "DSOF-34537"
+      },
+      {
+        "category": "Fixes",
+        "description": "Designer will now keep the outgoing clip playing for the whole video layer crossfade when the clip changes during playback, instead of freezing it.",
+        "dsof": "DSOF-34122"
+      },
+      {
+        "category": "Fixes",
+        "description": "Designer will no longer leak memory while the RenderStream Receive Health widget is open. This could occasionally lead to crashes in long-running sessions testing and editing RenderStream Layers.",
+        "dsof": "DSOF-26069"
+      },
+      {
+        "category": "Fixes",
+        "description": "Designer will now run local plugins that set requiresSession: false without an active Ethernet link.",
+        "dsof": "DSOF-33525"
+      },
+      {
+        "category": "Fixes",
+        "description": "Designer will now accept a Sockpuppet property’s option values sent over OSC or HTTP regardless of their case, so “pause” now sets a layer’s At End Point to Pause.",
+        "dsof": "DSOF-34652"
+      }
+    ],
+    "released": "December 2nd 2026",
+    "starter_build": "279854"
   }
 }
