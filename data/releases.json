@@ -1,5 +1,263 @@
 [
   {
+    "version": "r34.4",
+    "build": "281731",
+    "starter_build": "281732",
+    "released": "December 9th 2026",
+    "url": "https://help.disguise.one/designer/release-notes/r34#r344---mcp-server-nmos-failover-and-usability-features",
+    "changes": [
+      {
+        "dsof": "DSOF-33442",
+        "category": "AI and API-based Programming",
+        "description": "Designer now includes an MCP server, served at `http://<designer-machine>/api/mcp/rpc` alongside the other APIs, so AI agents can inspect and control Designer. It also serves the Designer skill, which tells an agent how to work with Designer, including how to create a project and read console logs."
+      },
+      {
+        "dsof": "DSOF-33866",
+        "category": "AI and API-based Programming",
+        "description": "The Service API can now create a new project, matching one made in d3Manager."
+      },
+      {
+        "dsof": "DSOF-20732",
+        "category": "AI and API-based Programming",
+        "description": "The Service API now reports the capacity and free space of each fixed drive on every machine on the network, at `GET /api/service/system/disks`."
+      },
+      {
+        "dsof": "DSOF-34300",
+        "category": "AI and API-based Programming",
+        "description": "The installer now includes the Python API stub file (`d3.pyi`) for the installed version, so code editors and the Designer skill use the API of the release you are running."
+      },
+      {
+        "dsof": "DSOF-34168",
+        "category": "AI and API-based Programming",
+        "description": "The Python API stub now marks reflected methods as positional-only, so code editors warn when a script passes their arguments by name (`method(value=1)`), which Designer rejects at run time."
+      },
+      {
+        "dsof": "DSOF-34367",
+        "category": "AI and API-based Programming",
+        "description": "The Python API stub now declares reflected arrays and vectors as the array types Designer returns, rather than as lists."
+      },
+      {
+        "dsof": "DSOF-33887",
+        "category": "AI and API-based Programming",
+        "description": "Python API parameters that take a C string are now declared as strings rather than integers."
+      },
+      {
+        "dsof": "DSOF-34321",
+        "category": "AI and API-based Programming",
+        "description": "Python scripts can now assign to a key of a reflected map, such as `flags[key] = value`."
+      },
+      {
+        "dsof": "DSOF-33282",
+        "category": "AI and API-based Programming",
+        "description": "`FieldSequence.getSequencedValue()` will now return a field’s value with its expression applied, so plugins no longer need the deprecated `FieldSequence.eval()` to read it."
+      },
+      {
+        "dsof": "DSOF-23981",
+        "category": "General Improvements",
+        "description": "Designer now has an Undo History window that lists your past actions by name and lets you jump back to any point in one click, rather than undoing one action at a time. The history is also available to plugins and external tools over the session API."
+      },
+      {
+        "dsof": "DSOF-28170",
+        "category": "General Improvements",
+        "description": "**Alt** + click a collapsible section heading to collapse or expand every sibling section in the same widget at once. See Designer keyboard shortcuts."
+      },
+      {
+        "dsof": "DSOF-33632",
+        "category": "General Improvements",
+        "description": "Designer now ignores the temporary `.fk_tmp` files that File Kitty writes during a transfer, as it already does for FreeFileSync and GoodSync, so they no longer appear in the media bin."
+      },
+      {
+        "dsof": "DSOF-32554",
+        "category": "General Improvements",
+        "description": "Holding down **Backspace** in a web plugin’s text field now deletes repeatedly, as it does elsewhere."
+      },
+      {
+        "dsof": "DSOF-34056",
+        "category": "3D Visualiser and Mappings",
+        "description": "The new Object List shows every object in the project, including objects that are not on the stage, with search and filtering, so you can find and open an object without hunting for it in the visualiser."
+      },
+      {
+        "dsof": "DSOF-33402",
+        "category": "3D Visualiser and Mappings",
+        "description": "Objects can now be made unpickable, so a large pre-visualisation mesh no longer opens its editor when you click the projection surfaces behind it."
+      },
+      {
+        "dsof": "DSOF-33704",
+        "category": "3D Visualiser and Mappings",
+        "description": "The Meshes library now has an **Import meshes as…** button that creates one screen (or other stage object) for every mesh in the folder or search shown, named after the mesh and with the mesh already assigned."
+      },
+      {
+        "dsof": "DSOF-29557",
+        "category": "3D Visualiser and Mappings",
+        "description": "The feed warp widget can now be resized, so you can keep the warps of several projectors open side by side."
+      },
+      {
+        "dsof": "DSOF-33835",
+        "category": "3D Visualiser and Mappings",
+        "description": "Perspective Mapping now has a **Centre shift** setting, which works like a projector’s lens shift and is defined as in Camera Plate Mapping, so content rendered from a low **Eyepoint** can be shifted up the screen without changing its perspective."
+      },
+      {
+        "dsof": "DSOF-33604",
+        "category": "3D Visualiser and Mappings",
+        "description": "Spherical Mapping has a new **Vertical arc from** setting: choose **Equator** to centre the vertical arc on the horizon instead of starting it at the North Pole."
+      },
+      {
+        "dsof": "DSOF-33616",
+        "category": "3D Visualiser and Mappings",
+        "description": "Rendering with Mesh Mappings is now faster."
+      },
+      {
+        "dsof": "DSOF-17467",
+        "category": "3D Visualiser and Mappings",
+        "description": "The Visualiser now draws object labels in one batched pass, so projects with many objects, such as hundreds of projectors, no longer slow down when labels are shown."
+      },
+      {
+        "dsof": "DSOF-30806",
+        "category": "Sequencing and Layers",
+        "description": "Right-click a Look Layer and choose **Extract layers from Look** to copy the Look’s layers onto the track, keeping their order, timing and keyframes, as layers you can edit without changing the Look."
+      },
+      {
+        "dsof": "DSOF-34308",
+        "category": "Sequencing and Layers",
+        "description": "The Look Layer editor now shows an overview of the Look’s timeline, with its layers and a playhead at the Look’s current position."
+      },
+      {
+        "dsof": "DSOF-27888",
+        "category": "Sequencing and Layers",
+        "description": "Press **Shift + A** to select every layer under the playhead, so you no longer need to **Ctrl** + click each one. See Designer keyboard shortcuts."
+      },
+      {
+        "dsof": "DSOF-34353",
+        "category": "Sequencing and Layers",
+        "description": "A Web layer can now take a texture input from other Designer content, such as a video layer or a PreComp, which the page receives each frame to draw with."
+      },
+      {
+        "dsof": "DSOF-27399",
+        "category": "Sequencing and Layers",
+        "description": "Web and Text layers now render faster, because the browser hands each frame to Designer on the GPU instead of copying it through the CPU."
+      },
+      {
+        "dsof": "DSOF-34123",
+        "category": "Hardware Configuration",
+        "description": "The IP-VFC card editor now shows the card’s software and firmware versions."
+      },
+      {
+        "dsof": "DSOF-32735",
+        "category": "Hardware Configuration",
+        "description": "In the **Video Input Patch**, you can now copy one machine’s video input patches to another machine, or to every machine, instead of patching each machine by hand."
+      },
+      {
+        "dsof": "DSOF-33832",
+        "category": "Hardware Configuration",
+        "description": "Audio patches now have level meters, so you can check that sound is reaching an audio device and how loud it is."
+      },
+      {
+        "dsof": "DSOF-33145",
+        "category": "Hardware Configuration",
+        "description": "NMOS now supports machine failover: when a server fails, its Understudy redirects the NMOS receivers listening to it to its own IP-VFC outputs, and subscribes its IP Video Ins to the senders the failed machine was using."
+      },
+      {
+        "dsof": "DSOF-34343",
+        "category": "Hardware Configuration",
+        "description": "A new NMOS Status widget brings the registry, connection and sender and receiver information together in one place."
+      },
+      {
+        "dsof": "DSOF-34276",
+        "category": "Hardware Configuration",
+        "description": "Designer now follows an NMOS registry failure as it happens, moving to the next registry in priority order."
+      },
+      {
+        "dsof": "DSOF-34376",
+        "category": "Hardware Configuration",
+        "description": "When an IP-VFC card sending ST 2110 is locked to PTP, the SDP file Designer advertises over NMOS now names the PTP grandmaster and domain, so NMOS devices that require PTP information accept it."
+      },
+      {
+        "dsof": "DSOF-33867",
+        "category": "Security",
+        "description": "Designer now ships an updated nginx, which fixes CVE-2026-1642 (SSL upstream injection)."
+      },
+      {
+        "dsof": "DSOF-33516",
+        "category": "Fixes",
+        "description": "Designer will no longer fail to reopen a project after the tempo of a track with layers has been changed."
+      },
+      {
+        "dsof": "DSOF-34083",
+        "category": "Fixes",
+        "description": "Live Update will no longer become blocked on an Understudy straight after it launches into a running session with very complex networking."
+      },
+      {
+        "dsof": "DSOF-33034",
+        "category": "Fixes",
+        "description": "A RenderStream layer split across several render nodes will no longer tear at the boundary between the nodes’ regions when the nodes drop frames."
+      },
+      {
+        "dsof": "DSOF-33817",
+        "category": "Fixes",
+        "description": "Designer will now stop and start RenderStream workloads promptly when they use an asset with multiple channels."
+      },
+      {
+        "dsof": "DSOF-33785",
+        "category": "Fixes",
+        "description": "PreComps and other procedural textures (lookup, composite, soft edge and gradient textures) will no longer apply the default OCIO input transform in OCIO colour mode."
+      },
+      {
+        "dsof": "DSOF-34220",
+        "category": "Fixes",
+        "description": "Right-clicking a multi-value field, such as a resolution or position, will now open its MetaField editor, as it does for a single-value field."
+      },
+      {
+        "dsof": "DSOF-34035",
+        "category": "Fixes",
+        "description": "The Look Builder will no longer grow over the state bar when a layer has many exposed fields."
+      },
+      {
+        "dsof": "DSOF-34475",
+        "category": "Fixes",
+        "description": "An Editor connected to a Director will no longer repeatedly show “OSC Device: Can only send if Solo, Director or Dedicated Director” while a layer sends OSC in Output mode from the Director."
+      },
+      {
+        "dsof": "DSOF-34251",
+        "category": "Fixes",
+        "description": "Importing projectors from a CSV file will now import every row, including rows with duplicate names."
+      },
+      {
+        "dsof": "DSOF-34247",
+        "category": "Fixes",
+        "description": "Designer will no longer let plugins and Python Execution API scripts read the restricted `Layer.module` property, which was restricted but not enforced. Use `PlayHead.getModuleForLayer` instead."
+      }
+    ]
+  },
+  {
+    "version": "r34.3.2",
+    "build": "281725",
+    "starter_build": "281726",
+    "released": "December 9th 2026",
+    "url": "https://help.disguise.one/designer/release-notes/r34#r3432---hotfixes",
+    "changes": [
+      {
+        "dsof": "DSOF-34153",
+        "category": "Improvements",
+        "description": "Designer’s tools and system diagnostics no longer depend on VBScript or WMIC, so they work on Windows 11 25H2 and later, which no longer include WMIC, and on any Windows installation where VBScript has been removed."
+      },
+      {
+        "dsof": "DSOF-33258",
+        "category": "Fixes",
+        "description": "Designer will no longer incorrectly watermark RenderStream Local layers on X2 and X3 machines that have a RenderStream license."
+      },
+      {
+        "dsof": "DSOF-34691",
+        "category": "Fixes",
+        "description": "Designer will no longer throw access violations or crash when a video input’s signal format changes while its preview drop-down is being opened and closed rapidly in the Video Input Patch."
+      },
+      {
+        "dsof": "DSOF-34347",
+        "category": "Fixes",
+        "description": "Designer will no longer log access violations when video input mappings change after the Video Input Patch input configuration has been closed."
+      }
+    ]
+  },
+  {
     "version": "r34.3.1",
     "build": "279859",
     "starter_build": "279860",
@@ -2299,6 +2557,30 @@
         "dsof": "",
         "category": "Changes",
         "description": "Moving a range of media servers (2x4pro, GX 1, GX 2, GX 2C, VX1, VX 2, VX 4, VX 4N) from End of Production to End of Support. These servers will require a software license to use with r33.0 and above, but will continue to function normally on all supported releases up to and including r32 with critical bugfix updates."
+      }
+    ]
+  },
+  {
+    "version": "r32.5.2",
+    "build": "281721",
+    "starter_build": "281722",
+    "released": "December 9th 2026",
+    "url": "https://help.disguise.one/designer/release-notes/r32#r3252---hotfixes",
+    "changes": [
+      {
+        "dsof": "DSOF-34153",
+        "category": "Improvements",
+        "description": "Designer’s tools and system diagnostics no longer depend on VBScript or WMIC, so they work on Windows 11 25H2 and later, which no longer include WMIC, and on any Windows installation where VBScript has been removed."
+      },
+      {
+        "dsof": "DSOF-34691",
+        "category": "Fixes",
+        "description": "Designer will no longer throw access violations or crash when a video input’s signal format changes while its preview drop-down is being opened and closed rapidly in the **Video Input Patch**."
+      },
+      {
+        "dsof": "DSOF-34347",
+        "category": "Fixes",
+        "description": "Designer will no longer log access violations when video input mappings change after the **Video Input Patch** input configuration has been closed."
       }
     ]
   },
