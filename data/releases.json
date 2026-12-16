@@ -1,5 +1,49 @@
 [
   {
+    "version": "r34.4.1",
+    "build": "283595",
+    "starter_build": "283596",
+    "released": "December 16th 2026",
+    "url": "https://help.disguise.one/designer/release-notes/r34#r3441---hotfixes",
+    "changes": [
+      {
+        "dsof": "DSOF-34780",
+        "category": "Fixes",
+        "description": "Dragging an arrow between two layers in a **Layer Stack** editor will now create the arrow, rather than logging a Python error."
+      },
+      {
+        "dsof": "DSOF-34877",
+        "category": "Fixes",
+        "description": "Projects with many Text layers targeting very large mappings will no longer occasionally fail to load by running out of memory."
+      },
+      {
+        "dsof": "DSOF-34860",
+        "category": "Fixes",
+        "description": "The Designer MCP server’s tool input schemas will now mark which inputs are required, so MCP clients send them."
+      },
+      {
+        "dsof": "DSOF-34798",
+        "category": "Fixes",
+        "description": "Designer will no longer hang and crash when the project’s refresh rate is changed in projects that use looping slideshows."
+      },
+      {
+        "dsof": "DSOF-34729",
+        "category": "Fixes",
+        "description": "Designer will no longer crash at startup when the project’s `objects\\VideoFile` folder contains a junction or symbolic link to another folder. The linked folder’s contents will now show as content available to the project."
+      },
+      {
+        "dsof": "DSOF-34621",
+        "category": "Fixes",
+        "description": "Deleting a device recording take will now remove its files from disk, so the deleted take no longer reappears and the next recording is saved."
+      },
+      {
+        "dsof": "DSOF-34511",
+        "category": "Fixes",
+        "description": "Opening Receive Health from a RenderStream Local workload will now open the RenderStream Local **Receive Health** widget instead of the standard one."
+      }
+    ]
+  },
+  {
     "version": "r34.4",
     "build": "281731",
     "starter_build": "281732",
@@ -2557,6 +2601,40 @@
         "dsof": "",
         "category": "Changes",
         "description": "Moving a range of media servers (2x4pro, GX 1, GX 2, GX 2C, VX1, VX 2, VX 4, VX 4N) from End of Production to End of Support. These servers will require a software license to use with r33.0 and above, but will continue to function normally on all supported releases up to and including r32 with critical bugfix updates."
+      }
+    ]
+  },
+  {
+    "version": "r32.5.3",
+    "build": "283583",
+    "starter_build": "283584",
+    "released": "December 16th 2026",
+    "url": "https://help.disguise.one/designer/release-notes/r32#r3253---hotfixes",
+    "changes": [
+      {
+        "dsof": "DSOF-33501",
+        "category": "Fixes",
+        "description": "Stitched video content (rendered with Single Large Canvas (SLC) enabled) will now display in full on the outgoing clip when a video layer transition is retriggered mid-fade."
+      },
+      {
+        "dsof": "DSOF-34798",
+        "category": "Fixes",
+        "description": "Designer will no longer hang and crash when the project’s refresh rate is changed in projects that use looping slideshows."
+      },
+      {
+        "dsof": "DSOF-34729",
+        "category": "Fixes",
+        "description": "Designer will no longer crash at startup when the project’s `objects\\VideoFile` folder contains a junction or symbolic link to another folder. The linked folder’s contents will now show as content available to the project."
+      },
+      {
+        "dsof": "DSOF-34621",
+        "category": "Fixes",
+        "description": "Deleting a device recording take will now remove its files from disk, so the deleted take no longer reappears and the next recording is saved."
+      },
+      {
+        "dsof": "DSOF-34511",
+        "category": "Fixes",
+        "description": "Opening Receive Health from a RenderStream Local workload will now open the RenderStream Local Receive Health widget instead of the standard one."
       }
     ]
   },
