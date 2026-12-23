@@ -18439,5 +18439,108 @@
         "description": "Opening Receive Health from a RenderStream Local workload will now open the RenderStream Local Receive Health widget instead of the standard one."
       }
     ]
+  },
+  "7444750fee1a89c36cce15947352f497687e7cb9732f637a5958052207e802de": {
+    "version": "r34.4.2",
+    "url": "https://help.disguise.one/designer/release-notes/r34#r3442---hotfixes",
+    "build": "285103",
+    "starter_build": "285104",
+    "released": "December 23rd 2026",
+    "entries": [
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34895",
+        "description": "Designer will no longer fail to upgrade some projects, from r33.2.4 or earlier, that have layers mapped to DMX banks in multi-edit sessions."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-33191",
+        "description": "Designer will no longer display errors when layers that use arrows are cut, pasted and then those actions are undone."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-32891",
+        "description": "Designer will now generate thumbnails for newly added video content straight away, instead of only once the clip has been added to a keyframe editor."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-21704",
+        "description": "The **Clear Web Cache** button in the web layer editor will now clear the web browser cache."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34946",
+        "description": "Machines in a session that fail to project sync will no longer occasionally appear to be synced when they are not."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34701",
+        "description": "Designer will no longer show repeated ‘Unable to clean up’ notifications when audio layer playback stops."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34651",
+        "description": "Designer will no longer show a Python error when right-clicking a mapping that appears as a child in another object’s hierarchy."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-32957",
+        "description": "Designer will no longer show an “‘int’ object is not callable” error when clicking in the missing media list."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-32166",
+        "description": "The video clip list editor will now show the **clip start** and **clip end** columns."
+      }
+    ]
+  },
+  "bbc94c5a69e84a751be8feaa0cd40f4420a328ef053dd3440c38e2470367d29f": {
+    "version": "r32.5.4",
+    "url": "https://help.disguise.one/designer/release-notes/r32#r3254---hotfixes",
+    "build": "285101",
+    "starter_build": "285102",
+    "released": "December 23rd 2026",
+    "entries": [
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-33191",
+        "description": "Designer will no longer display errors when layers that use arrows are cut, pasted and then those actions are undone."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-32891",
+        "description": "Designer will now generate thumbnails for newly added video content straight away, instead of only once the clip has been added to a keyframe editor."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-21704",
+        "description": "The **Clear Web Cache** button in the web layer editor will now clear the web browser cache."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34946",
+        "description": "Machines in a session that fail to project sync will no longer occasionally appear to be synced when they are not."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34701",
+        "description": "Designer will no longer show repeated ‘Unable to clean up’ notifications when audio layer playback stops."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-34651",
+        "description": "Designer will no longer show a Python error when right-clicking a mapping that appears as a child in another object’s hierarchy."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-32957",
+        "description": "Designer will no longer show an “‘int’ object is not callable” error when clicking in the missing media list."
+      },
+      {
+        "category": "Fixes",
+        "dsof": "DSOF-32166",
+        "description": "The video clip list editor will now show the **clip start** and **clip end** columns."
+      }
+    ]
   }
 }
